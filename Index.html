@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Calvin | Websites That Get You Clients</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Inter', sans-serif;
+}
+
+html{ scroll-behavior:smooth; }
+
+body{
+  background:#05070F;
+  color:#E5E7EB;
+}
+
+/* TOP NAV */
+nav{
+  position:fixed;
+  top:0;
+  width:100%;
+  padding:16px 10%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:rgba(10,12,20,0.7);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid rgba(255,255,255,0.05);
+  z-index:1000;
+}
+
+.logo{
+  font-weight:800;
+  color:#38BDF8;
+}
+
+nav a{
+  margin-left:15px;
+  text-decoration:none;
+  color:#CBD5E1;
+  font-size:14px;
+}
+
+nav a:hover{
+  color:#38BDF8;
+}
+
+/* HERO (CONVERSION FOCUSED) */
+.hero{
+  height:100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  padding:0 20px;
+}
+
+.hero h1{
+  font-size:52px;
+  font-weight:800;
+}
+
+.hero h1 span{
+  color:#38BDF8;
+}
+
+.hero p{
+  max-width:650px;
+  margin-top:15px;
+  color:#94A3B8;
+}
+
+/* CTA BUTTONS */
+.cta{
+  margin-top:25px;
+  display:flex;
+  gap:12px;
+}
+
+.btn{
+  padding:12px 18px;
+  border-radius:10px;
+  text-decoration:none;
+  font-weight:700;
+  transition:0.3s;
+}
+
+.primary{
+  background:#38BDF8;
+  color:#000;
+}
+
+.primary:hover{
+  transform:scale(1.05);
+}
+
+.secondary{
+  border:1px solid #38BDF8;
+  color:#38BDF8;
+}
+
+.secondary:hover{
+  background:#38BDF8;
+  color:#000;
+}
+
+/* SECTIONS */
+section{
+  padding:90px 10%;
+}
+
+.title{
+  text-align:center;
+  font-size:28px;
+  color:#38BDF8;
+  margin-bottom:40px;
+}
+
+/* GRID */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:20px;
+}
+
+/* CARDS */
+.card{
+  background:rgba(255,255,255,0.04);
+  border:1px solid rgba(255,255,255,0.06);
+  padding:22px;
+  border-radius:14px;
+}
+
+.card h3{
+  color:#38BDF8;
+  margin-bottom:10px;
+}
+
+/* PRICING (IMPORTANT FOR SALES) */
+.price{
+  font-size:22px;
+  font-weight:800;
+  color:#38BDF8;
+  margin-top:10px;
+}
+
+/* WHATSAPP FLOAT */
+.whatsapp{
+  position:fixed;
+  bottom:20px;
+  right:20px;
+  background:#25D366;
+  color:white;
+  padding:14px 16px;
+  border-radius:50px;
+  font-weight:700;
+  text-decoration:none;
+  z-index:2000;
+}
+
+/* FOOTER */
+footer{
+  text-align:center;
+  padding:30px;
+  color:#64748B;
+  border-top:1px solid rgba(255,255,255,0.05);
+}
+
+/* MOBILE */
+@media(max-width:768px){
+  .hero h1{ font-size:34px; }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <div class="logo">Calvin Web Studio</div>
+  <div>
+    <a href="#services">Services</a>
+    <a href="#work">Work</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <h1>I Build <span>Websites That Bring Clients</span> to Your Business</h1>
+  <p>Modern, high-converting websites for local businesses like roofing, salons, real estate, HVAC, and more.</p>
+
+  <div class="cta">
+    <a class="btn primary" href="https://wa.me/2349169379616">Get Your Website</a>
+    <a class="btn secondary" href="#pricing">View Pricing</a>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="title">What I Do</div>
+
+  <div class="grid">
+    <div class="card">
+      <h3>Business Websites</h3>
+      <p>Turn visitors into paying customers with modern design.</p>
+    </div>
+
+    <div class="card">
+      <h3>Lead Generation Sites</h3>
+      <p>Designed to get phone calls, WhatsApp messages, and bookings.</p>
+    </div>
+
+    <div class="card">
+      <h3>Website Redesign</h3>
+      <p>Upgrade old websites into premium, high-trust platforms.</p>
+    </div>
+  </div>
+</section>
+
+<!-- WORK (CONVERTING STYLE) -->
+<section id="work">
+  <div class="title">Recent Client Results (Demo)</div>
+
+  <div class="grid">
+    <div class="card">
+      <h3>Roofing Company Website</h3>
+      <p>Optimized for local lead generation and phone calls.</p>
+    </div>
+
+    <div class="card">
+      <h3>Luxury Salon Website</h3>
+      <p>Booking-focused design for premium beauty services.</p>
+    </div>
+
+    <div class="card">
+      <h3>Real Estate Website</h3>
+      <p>Property listing layout with inquiry system.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING (VERY IMPORTANT) -->
+<section id="pricing">
+  <div class="title">Pricing</div>
+
+  <div class="grid">
+    <div class="card">
+      <h3>Starter Website</h3>
+      <p>Simple professional website</p>
+      <div class="price">$500</div>
+    </div>
+
+    <div class="card">
+      <h3>Business Website</h3>
+      <p>High conversion + mobile optimized</p>
+      <div class="price">$1,500</div>
+    </div>
+
+    <div class="card">
+      <h3>Premium Agency Site</h3>
+      <p>Full branding + lead system + SEO</p>
+      <div class="price">$3,000+</div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="title">Get Your Website</div>
+
+  <div class="card" style="text-align:center;">
+    <p><b>Email:</b> kevinwebdav8@gmail.com</p>
+    <p style="margin-top:10px;">Fast response via WhatsApp</p>
+  </div>
+</section>
+
+<footer>
+  © 2026 Calvin Web Studio — Websites That Bring Clients
+</footer>
+
+<!-- WHATSAPP FLOAT -->
+<a class="whatsapp" href="https://wa.me/2349169379616" target="_blank">
+  WhatsApp Me
+</a>
+
+</body>
+</html>
